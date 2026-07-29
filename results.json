@@ -1,0 +1,184 @@
+{
+  "n_rows_modelled": 5999,
+  "positive_prevalence": 0.4229,
+  "split": {
+    "train": 4799,
+    "test": 1200,
+    "cv_folds": 5
+  },
+  "baseline": {
+    "accuracy": 0.5775,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5
+  },
+  "cv_results": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.8274,
+      "cv_std": 0.0105,
+      "n_candidates": 8,
+      "best_params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.8365,
+      "cv_std": 0.0103,
+      "n_candidates": 16,
+      "best_params": {
+        "class_weight": null,
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      }
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc": 0.8188,
+      "cv_std": 0.009,
+      "n_candidates": 8,
+      "best_params": {
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 40
+      }
+    }
+  ],
+  "holdout_at_0.5": {
+    "Logistic Regression": {
+      "threshold": 0.5,
+      "accuracy": 0.7583,
+      "precision": 0.688,
+      "recall": 0.783,
+      "f1": 0.7325,
+      "roc_auc": 0.8391,
+      "pr_auc": 0.7828
+    },
+    "Random Forest": {
+      "threshold": 0.5,
+      "accuracy": 0.7633,
+      "precision": 0.7483,
+      "recall": 0.6627,
+      "f1": 0.7029,
+      "roc_auc": 0.849,
+      "pr_auc": 0.7928
+    },
+    "Gradient Boosting": {
+      "threshold": 0.5,
+      "accuracy": 0.7458,
+      "precision": 0.6935,
+      "recall": 0.714,
+      "f1": 0.7036,
+      "roc_auc": 0.8286,
+      "pr_auc": 0.7401
+    }
+  },
+  "champion": "Random Forest",
+  "business_threshold": 0.3851,
+  "champion_at_business_threshold": {
+    "threshold": 0.3851,
+    "accuracy": 0.7258,
+    "precision": 0.6275,
+    "recall": 0.8639,
+    "f1": 0.727,
+    "roc_auc": 0.849,
+    "pr_auc": 0.7928
+  },
+  "confusion_matrix_default": [
+    [
+      580,
+      113
+    ],
+    [
+      171,
+      336
+    ]
+  ],
+  "confusion_matrix_business": [
+    [
+      433,
+      260
+    ],
+    [
+      69,
+      438
+    ]
+  ],
+  "top_features": [
+    {
+      "feature": "genres",
+      "importance": 0.17165370242293326,
+      "std": 0.009672911558799966
+    },
+    {
+      "feature": "countries",
+      "importance": 0.033126417741802416,
+      "std": 0.004241136197745504
+    },
+    {
+      "feature": "description",
+      "importance": 0.0187114879422573,
+      "std": 0.0024347013360395495
+    },
+    {
+      "feature": "catalogue_lag_years",
+      "importance": 0.010375094990479694,
+      "std": 0.0030223731909718955
+    },
+    {
+      "feature": "release_year",
+      "importance": 0.009051062897216789,
+      "std": 0.0020356736370618434
+    },
+    {
+      "feature": "cast_size",
+      "importance": 0.00807540038309279,
+      "std": 0.0011292451191331615
+    },
+    {
+      "feature": "runtime_min",
+      "importance": 0.007089207089207172,
+      "std": 0.0027708962499795264
+    },
+    {
+      "feature": "n_seasons",
+      "importance": 0.003686626763549894,
+      "std": 0.0012902033887020829
+    },
+    {
+      "feature": "month_added",
+      "importance": 0.0019029403644789,
+      "std": 0.000624226726678583
+    },
+    {
+      "feature": "year_added",
+      "importance": 0.0016578862732709587,
+      "std": 0.001002195789655739
+    },
+    {
+      "feature": "has_director",
+      "importance": 0.0011324857478704486,
+      "std": 0.000989947510557887
+    },
+    {
+      "feature": "is_movie",
+      "importance": 0.0005034851188698064,
+      "std": 0.0011238408932377805
+    },
+    {
+      "feature": "desc_word_count",
+      "importance": -3.842311534613119e-05,
+      "std": 0.0005702710150404534
+    },
+    {
+      "feature": "desc_char_len",
+      "importance": -0.0002550156396309289,
+      "std": 0.0003502049798196608
+    }
+  ]
+}
